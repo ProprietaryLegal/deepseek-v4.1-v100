@@ -1,5 +1,7 @@
 # deepseek-v4.1-v100
 
+> PLI Labs keeps this [October 2026 snapshot](https://github.com/ProprietaryLegal/deepseek-v4.1-v100/tree/23cec6a9fcd1d8face54c178fced8b4300628ae5) for the 1017 model. The setup and measurements below are from that release. See [PLI Labs](https://github.com/ProprietaryLegal/pli-labs) for current builds.
+
 1Cat-vLLM engine snapshot for serving
 [DeepSeek-V4.1-Flash-1017 EXL3 franken-v100](https://huggingface.co/philbert440/DeepSeek-V4.1-Flash-1017-EXL3-franken-v100)
 at its native 1,048,576-token context on 8× V100-SXM2-32GB, plus a prebuilt SM70 wheel.
